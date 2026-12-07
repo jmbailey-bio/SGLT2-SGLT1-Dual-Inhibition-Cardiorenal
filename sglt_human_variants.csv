@@ -1,0 +1,21 @@
+gene,uniprot_id,variant,residue_pos,wt_aa,mut_aa,uniprot_verified,canonical_residue_match,uniprot_natural_variant_feature,phenotype_class,uniprot_feature_id,uniprot_variant_annotation,domain_region,hg38_hgvs_g,clinvar_variant_id,clinvar_significance,clinvar_accession_version,clinvar_conditions,revel_score,cadd_phred,gnomad_max_af
+SLC5A2,P31639,A89T,89,A,T,True,True,False,FRG_LoF,,,TM2_Core,chr16:g.31484885G>A,253135,Pathogenic,VCV000253135.1,Familial renal glucosuria,0.877,33.0,7.96267e-06
+SLC5A2,P31639,F98L,98,F,L,True,True,False,FRG_LoF,,,TM2_AglyconeGate_R3,chr16:g.31484914C>A,29882,Pathogenic,VCV000029882.1,Familial renal glucosuria,0.732,23.6,
+SLC5A2,P31639,E99K,99,E,K,True,True,False,FRG_Pocket_VUS,,,TM2_SugarCage_R1,chr16:g.31484915G>A,3444872,Uncertain significance,VCV003444872.1,Inborn genetic diseases,0.951,34.0,6.56797e-06
+SLC5A2,P31639,A102V,102,A,V,True,True,False,FRG_Pocket_VUS,,,TM2_ConservedPocket_R3,chr16:g.31485730C>T,3067930,Uncertain significance,VCV003067930.2,Familial renal glucosuria,0.816,27.9,6.56978e-06
+SLC5A2,P31639,R132C,132,R,C,True,True,False,FRG_LoF,,,TM3_Core,chr16:g.31485819C>T,3580288,Likely pathogenic,VCV003580288.1,Familial renal glucosuria,0.904,33.0,2.62757e-05
+SLC5A2,P31639,L145R,145,L,R,True,True,False,FRG_LoF,,,TM3_Core,chr16:g.31485859T>G,3256638,Likely pathogenic,VCV003256638.1,Familial renal glucosuria,0.932,31.0,
+SLC5A2,P31639,H268Y,268,H,Y,True,True,False,FRG_Loop_VUS,,,EL3_ExtracellularLoop_R4,chr16:g.31487676C>T,3580309,Uncertain significance,VCV003580309.1,Familial renal glucosuria,0.362,23.2,
+SLC5A2,P31639,K321R,321,K,R,True,True,False,FRG_LoF,,,TM7_SugarCage_R1,chr16:g.31488114A>G,3580320,Pathogenic/Likely pathogenic,VCV003580320.4,Familial renal glucosuria; SLC5A2-related disorder,0.951,31.0,3.97826e-05
+SLC5A2,P31639,R368W,368,R,W,True,True,False,FRG_LoF,,,TM8_Core,chr16:g.31488463C>T,1285213,Likely pathogenic,VCV001285213.8,Familial renal glucosuria; SLC5A2-related disorder,0.655,28.8,3.38501e-05
+SLC5A2,P31639,R479G,479,R,G,True,True,False,FRG_LoF,,,TM11_Core,chr16:g.31489034C>G,29881,Pathogenic,VCV000029881.1,Familial renal glucosuria,0.723,25.0,
+SLC5A1,P13866,D28N,28,D,N,True,True,True,GGM_LoF,VAR_007168,in GGM; dbSNP:rs121912668,TM0_Nterm,chr22:g.32043363G>A,12907,Pathogenic/Likely pathogenic,VCV000012907.6,Congenital glucose-galactose malabsorption; SLC5A1-related disorder,0.686,25.4,
+SLC5A1,P13866,I98T,98,I,T,True,True,False,GGM_SelectivityShell_VUS,,,TM2_DivergentShell_R2,chr22:g.32067020T>C,3587887,Uncertain significance,VCV003587887.1,Congenital glucose-galactose malabsorption,0.257,0.13,
+SLC5A1,P13866,S159P,159,S,P,True,True,True,GGM_LoF,VAR_086053,in GGM; loss of activity; dbSNP:rs933026071,TM4_Core,chr22:g.32068598T>C,2631995,Likely pathogenic,VCV002631995.5,Congenital glucose-galactose malabsorption,0.929,32.0,2.6295e-05
+SLC5A1,P13866,C255W,255,C,W,True,True,False,GGM_LoF,,,EL3_Disulfide,chr22:g.32084539C>G,992967,Pathogenic,VCV000992967.8,Congenital glucose-galactose malabsorption,0.751,25.4,
+SLC5A1,P13866,C292Y,292,C,Y,True,True,True,GGM_LoF,VAR_086058,in GGM; loss of activity; dbSNP:rs765502638,TM7_PocketWall,chr22:g.32084649G>A,1407543,Pathogenic,VCV001407543.8,Congenital glucose-galactose malabsorption,0.945,33.0,7.96115e-06
+SLC5A1,P13866,R300H,300,R,H,True,True,False,GGM_LoF,,,TM7_InnerGate,chr22:g.32084913G>A,3587899,Likely pathogenic,VCV003587899.1,Congenital glucose-galactose malabsorption,0.951,33.0,6.57099e-06
+SLC5A1,P13866,C355S,355,C,S,True,True,False,GGM_LoF,,,EL4_Disulfide,chr22:g.32086261T>A,3587901,Likely pathogenic,VCV003587901.1,Congenital glucose-galactose malabsorption,0.807,19.97,1.97078e-05
+SLC5A1,P13866,Q457R,457,Q,R,True,True,False,GGM_LoF,,,TM10_SugarCage_R1,chr22:g.32099272A>G,529229,Pathogenic/Likely pathogenic,VCV000529229.10,Congenital glucose-galactose malabsorption; SLC5A1-related disorder,0.913,24.5,6.76063e-05
+SLC5A1,P13866,R499H,499,R,H,True,True,True,GGM_LoF,VAR_086069,in GGM; impairs trafficking to the plasma membrane; decreases the sugar affinity; dbSNP:rs927157864,TM11_Multiallelic,chr22:g.32102068G>A,2138439,Likely pathogenic,VCV002138439.4,Congenital glucose-galactose malabsorption,0.668,32.0,
+SLC5A1,P13866,R499P,499,R,P,True,True,False,GGM_LoF,,,TM11_Multiallelic,chr22:g.32102068G>C,1686213,Pathogenic,VCV001686213.1,Congenital glucose-galactose malabsorption,0.677,29.4,

@@ -1,0 +1,6 @@
+arm,is_pooled_class,n_cases,n_2025q3,n_2025q4,n_2026q1,n_2026q2,n_2026q3,n_consumer,n_occupation_missing,n_physician,n_strict_hf,n_strict_ckd,n_hcp,pct_hcp,n_hf_indi,pct_hf_indi,n_ckd_indi,pct_ckd_indi,n_t2dm_indi,pct_t2dm_indi,n_us,n_known_nonus,n_eu_supranational,n_unassigned_country,n_missing_country,median_age,pct_missing_age,pct_female,pct_missing_sex,n_fatal,pct_fatal,faers_dedup_total,delete_tier1_ids,delete_tier2_matched_cases,delete_tier3_removed_rows
+Sotagliflozin,False,107,31,21,16,21,18,84,22,1,38,0,1,0.9,38,35.5,0,0.0,3,2.8,106,1,0,0,0,76.5,6.5,43.9,0.0,29,27.1,1899130,24011,5541,6015
+Canagliflozin,False,126,25,28,29,16,28,12,19,43,1,0,94,74.6,1,0.8,0,0.0,50,39.7,16,75,35,0,0,68.0,19.0,42.1,8.7,8,6.3,1899130,24011,5541,6015
+Empagliflozin,False,2870,600,544,653,563,510,261,1116,1054,342,149,1492,52.0,343,12.0,162,5.6,855,29.8,1722,620,528,0,0,70.0,36.6,37.0,14.0,102,3.6,1899130,24011,5541,6015
+Dapagliflozin,False,14210,7340,1714,1476,1717,1963,716,8678,3107,799,531,4813,33.9,821,5.8,573,4.0,1148,8.1,8392,4060,1360,0,398,72.0,57.4,37.5,11.5,4793,33.7,1899130,24011,5541,6015
+Selective_SGLT2_Pooled,True,17080,7940,2258,2129,2280,2473,977,9794,4161,1141,680,6305,36.9,1164,6.8,735,4.3,2003,11.7,10114,4680,1888,0,398,72.0,53.9,37.4,11.9,4895,28.7,1899130,24011,5541,6015

@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.0",
+  "certificate_id": "cert-aaad23994bd3",
+  "issued_at_utc": "2026-12-07T22:01:10Z",
+  "topic_id": "SGLT2-SGLT1-CARDIORENAL",
+  "project": "frontier-metabolic-cardiorenal",
+  "workspace": "2026-12-07-metabolic-sglt2-sglt1-cardiorenal",
+  "pdf_filename": "SGLT2_SGLT1_Dual_Inhibition_Cardiorenal_Preprint.pdf",
+  "pdf_sha256": "226d80db24c93f47bedaa64cdd074a3fb99910ea2dffd7ef824cac871644f9e9",
+  "pdf_bytes": 2765743,
+  "preproof_lint_passed": true,
+  "rigor_score": 100,
+  "rigor_grade": "A+",
+  "proof_board": {
+    "proof1_forensics": "codex/gpt-6.2-astra:xhigh",
+    "proof2_visual_pdf": "claudeAgent/claude-sonnet-5-5:xhigh",
+    "proof3_reviewer2_pi": "antigravity/gemini-4-neon:xhigh",
+    "final_signoff": "claudeAgent/claude-sonnet-5-5:xhigh",
+    "independent_families": [
+      "antigravity",
+      "claudeagent",
+      "codex"
+    ]
+  },
+  "certified": true,
+  "lint_excerpt": "{\n  \"passed\": true,\n  \"workspace\": \"2026-12-07-metabolic-sglt2-sglt1-cardiorenal\",\n  \"critical_count\": 0,\n  \"warning_count\": 0,\n  \"checks_passed\": [\n    \"py_compile (6 scripts)\",\n    \"no_hardcoded_local_paths\",\n    \"no_leaked_secrets\",\n    "
+}

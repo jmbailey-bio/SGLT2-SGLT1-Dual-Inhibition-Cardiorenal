@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this study, code, or empirical datasets, please cite this preprint."
+type: software
+title: "Dual SGLT1/SGLT2 Versus Selective SGLT2 Inhibition in Cardiorenal Disease: Renal-Intestinal-Cardiac Transcriptomics, FAERS Safety, and Cryo-EM Selectivity"
+authors:
+  - family-names: "Bailey"
+    given-names: "Jacob M."
+    orcid: "https://orcid.org/0009-0000-6433-5772"
+    affiliation: "Independent Researcher"
+    email: "jacob.michael.bailey@gmail.com"
+date-released: "2026-12-07"
+version: "1.0.0"
+doi: "10.5281/zenodo.24955649"
+license: "MIT"
+repository-code: "https://github.com/jmbailey-bio/SGLT2-SGLT1-Dual-Inhibition-Cardiorenal"
+keywords:
+  - SGLT2
+  - SGLT1
+  - MAP17
+  - sotagliflozin
+  - empagliflozin
+  - dapagliflozin
+  - canagliflozin
+  - cardiorenal disease
+  - FDA FAERS
+  - cryo-EM SASA

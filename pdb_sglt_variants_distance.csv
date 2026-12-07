@@ -1,0 +1,181 @@
+gene,variant,residue_pos,clinvar_significance,phenotype_class,pdb_id,structure_transporter,lig_code,lig_name,is_native_isoform,mapped_structure_pos,residue_resolved,min_heavy_atom_dist_A,direct_contact_4p5A
+SLC5A2,A89T,89,Pathogenic,FRG_LoF,8HEZ,SGLT2,LE6,Dapagliflozin,True,89,True,9.592,False
+SLC5A2,A89T,89,Pathogenic,FRG_LoF,7VSI,SGLT2,7R3,Empagliflozin,True,89,True,9.884,False
+SLC5A2,A89T,89,Pathogenic,FRG_LoF,8HG7,SGLT2,LFL,Sotagliflozin,True,89,True,9.919,False
+SLC5A2,A89T,89,Pathogenic,FRG_LoF,8HDH,SGLT2,L3R,Canagliflozin,True,89,True,9.717,False
+SLC5A2,A89T,89,Pathogenic,FRG_LoF,8HIN,SGLT2,LN9,Phlorizin,True,89,True,20.399,False
+SLC5A2,A89T,89,Pathogenic,FRG_LoF,9KMN,SGLT2,A1EFW,α-4FDG (Inward),True,89,True,15.608,False
+SLC5A2,A89T,89,Pathogenic,FRG_LoF,9KKQ,SGLT2,A1EFW,α-4FDG (Occluded),True,89,True,15.638,False
+SLC5A2,A89T,89,Pathogenic,FRG_LoF,7WMV,SGLT1,1YI,LX2761,False,92,True,9.506,False
+SLC5A2,A89T,89,Pathogenic,FRG_LoF,7YNI,SGLT1,KQC,β-4FDG (Occluded),False,92,True,15.088,False
+SLC5A2,F98L,98,Pathogenic,FRG_LoF,8HEZ,SGLT2,LE6,Dapagliflozin,True,98,True,3.31,True
+SLC5A2,F98L,98,Pathogenic,FRG_LoF,7VSI,SGLT2,7R3,Empagliflozin,True,98,True,2.403,True
+SLC5A2,F98L,98,Pathogenic,FRG_LoF,8HG7,SGLT2,LFL,Sotagliflozin,True,98,True,3.195,True
+SLC5A2,F98L,98,Pathogenic,FRG_LoF,8HDH,SGLT2,L3R,Canagliflozin,True,98,True,3.108,True
+SLC5A2,F98L,98,Pathogenic,FRG_LoF,8HIN,SGLT2,LN9,Phlorizin,True,98,True,12.008,False
+SLC5A2,F98L,98,Pathogenic,FRG_LoF,9KMN,SGLT2,A1EFW,α-4FDG (Inward),True,98,True,3.856,True
+SLC5A2,F98L,98,Pathogenic,FRG_LoF,9KKQ,SGLT2,A1EFW,α-4FDG (Occluded),True,98,True,3.673,True
+SLC5A2,F98L,98,Pathogenic,FRG_LoF,7WMV,SGLT1,1YI,LX2761,False,101,True,3.336,True
+SLC5A2,F98L,98,Pathogenic,FRG_LoF,7YNI,SGLT1,KQC,β-4FDG (Occluded),False,101,True,4.204,True
+SLC5A2,E99K,99,Uncertain significance,FRG_Pocket_VUS,8HEZ,SGLT2,LE6,Dapagliflozin,True,99,True,3.052,True
+SLC5A2,E99K,99,Uncertain significance,FRG_Pocket_VUS,7VSI,SGLT2,7R3,Empagliflozin,True,99,True,3.242,True
+SLC5A2,E99K,99,Uncertain significance,FRG_Pocket_VUS,8HG7,SGLT2,LFL,Sotagliflozin,True,99,True,3.396,True
+SLC5A2,E99K,99,Uncertain significance,FRG_Pocket_VUS,8HDH,SGLT2,L3R,Canagliflozin,True,99,True,2.98,True
+SLC5A2,E99K,99,Uncertain significance,FRG_Pocket_VUS,8HIN,SGLT2,LN9,Phlorizin,True,99,True,10.903,False
+SLC5A2,E99K,99,Uncertain significance,FRG_Pocket_VUS,9KMN,SGLT2,A1EFW,α-4FDG (Inward),True,99,True,2.381,True
+SLC5A2,E99K,99,Uncertain significance,FRG_Pocket_VUS,9KKQ,SGLT2,A1EFW,α-4FDG (Occluded),True,99,True,2.566,True
+SLC5A2,E99K,99,Uncertain significance,FRG_Pocket_VUS,7WMV,SGLT1,1YI,LX2761,False,102,True,3.129,True
+SLC5A2,E99K,99,Uncertain significance,FRG_Pocket_VUS,7YNI,SGLT1,KQC,β-4FDG (Occluded),False,102,True,2.765,True
+SLC5A2,A102V,102,Uncertain significance,FRG_Pocket_VUS,8HEZ,SGLT2,LE6,Dapagliflozin,True,102,True,3.507,True
+SLC5A2,A102V,102,Uncertain significance,FRG_Pocket_VUS,7VSI,SGLT2,7R3,Empagliflozin,True,102,True,3.736,True
+SLC5A2,A102V,102,Uncertain significance,FRG_Pocket_VUS,8HG7,SGLT2,LFL,Sotagliflozin,True,102,True,3.766,True
+SLC5A2,A102V,102,Uncertain significance,FRG_Pocket_VUS,8HDH,SGLT2,L3R,Canagliflozin,True,102,True,3.48,True
+SLC5A2,A102V,102,Uncertain significance,FRG_Pocket_VUS,8HIN,SGLT2,LN9,Phlorizin,True,102,True,13.56,False
+SLC5A2,A102V,102,Uncertain significance,FRG_Pocket_VUS,9KMN,SGLT2,A1EFW,α-4FDG (Inward),True,102,True,3.237,True
+SLC5A2,A102V,102,Uncertain significance,FRG_Pocket_VUS,9KKQ,SGLT2,A1EFW,α-4FDG (Occluded),True,102,True,3.351,True
+SLC5A2,A102V,102,Uncertain significance,FRG_Pocket_VUS,7WMV,SGLT1,1YI,LX2761,False,105,True,3.282,True
+SLC5A2,A102V,102,Uncertain significance,FRG_Pocket_VUS,7YNI,SGLT1,KQC,β-4FDG (Occluded),False,105,True,3.501,True
+SLC5A2,R132C,132,Likely pathogenic,FRG_LoF,8HEZ,SGLT2,LE6,Dapagliflozin,True,132,True,22.864,False
+SLC5A2,R132C,132,Likely pathogenic,FRG_LoF,7VSI,SGLT2,7R3,Empagliflozin,True,132,True,23.435,False
+SLC5A2,R132C,132,Likely pathogenic,FRG_LoF,8HG7,SGLT2,LFL,Sotagliflozin,True,132,True,23.148,False
+SLC5A2,R132C,132,Likely pathogenic,FRG_LoF,8HDH,SGLT2,L3R,Canagliflozin,True,132,True,23.441,False
+SLC5A2,R132C,132,Likely pathogenic,FRG_LoF,8HIN,SGLT2,LN9,Phlorizin,True,132,True,25.101,False
+SLC5A2,R132C,132,Likely pathogenic,FRG_LoF,9KMN,SGLT2,A1EFW,α-4FDG (Inward),True,132,True,22.755,False
+SLC5A2,R132C,132,Likely pathogenic,FRG_LoF,9KKQ,SGLT2,A1EFW,α-4FDG (Occluded),True,132,True,22.555,False
+SLC5A2,R132C,132,Likely pathogenic,FRG_LoF,7WMV,SGLT1,1YI,LX2761,False,135,True,23.188,False
+SLC5A2,R132C,132,Likely pathogenic,FRG_LoF,7YNI,SGLT1,KQC,β-4FDG (Occluded),False,135,True,22.676,False
+SLC5A2,L145R,145,Likely pathogenic,FRG_LoF,8HEZ,SGLT2,LE6,Dapagliflozin,True,145,True,13.192,False
+SLC5A2,L145R,145,Likely pathogenic,FRG_LoF,7VSI,SGLT2,7R3,Empagliflozin,True,145,True,12.892,False
+SLC5A2,L145R,145,Likely pathogenic,FRG_LoF,8HG7,SGLT2,LFL,Sotagliflozin,True,145,True,12.262,False
+SLC5A2,L145R,145,Likely pathogenic,FRG_LoF,8HDH,SGLT2,L3R,Canagliflozin,True,145,True,13.125,False
+SLC5A2,L145R,145,Likely pathogenic,FRG_LoF,8HIN,SGLT2,LN9,Phlorizin,True,145,True,15.881,False
+SLC5A2,L145R,145,Likely pathogenic,FRG_LoF,9KMN,SGLT2,A1EFW,α-4FDG (Inward),True,145,True,12.531,False
+SLC5A2,L145R,145,Likely pathogenic,FRG_LoF,9KKQ,SGLT2,A1EFW,α-4FDG (Occluded),True,145,True,13.021,False
+SLC5A2,L145R,145,Likely pathogenic,FRG_LoF,7WMV,SGLT1,1YI,LX2761,False,148,True,13.502,False
+SLC5A2,L145R,145,Likely pathogenic,FRG_LoF,7YNI,SGLT1,KQC,β-4FDG (Occluded),False,148,True,11.848,False
+SLC5A2,H268Y,268,Uncertain significance,FRG_Loop_VUS,8HEZ,SGLT2,LE6,Dapagliflozin,True,268,True,13.432,False
+SLC5A2,H268Y,268,Uncertain significance,FRG_Loop_VUS,7VSI,SGLT2,7R3,Empagliflozin,True,268,True,12.708,False
+SLC5A2,H268Y,268,Uncertain significance,FRG_Loop_VUS,8HG7,SGLT2,LFL,Sotagliflozin,True,268,True,14.288,False
+SLC5A2,H268Y,268,Uncertain significance,FRG_Loop_VUS,8HDH,SGLT2,L3R,Canagliflozin,True,268,True,12.656,False
+SLC5A2,H268Y,268,Uncertain significance,FRG_Loop_VUS,8HIN,SGLT2,LN9,Phlorizin,True,268,True,30.144,False
+SLC5A2,H268Y,268,Uncertain significance,FRG_Loop_VUS,9KMN,SGLT2,A1EFW,α-4FDG (Inward),True,268,True,19.549,False
+SLC5A2,H268Y,268,Uncertain significance,FRG_Loop_VUS,9KKQ,SGLT2,A1EFW,α-4FDG (Occluded),True,268,True,19.182,False
+SLC5A2,H268Y,268,Uncertain significance,FRG_Loop_VUS,7WMV,SGLT1,1YI,LX2761,False,268,True,10.27,False
+SLC5A2,H268Y,268,Uncertain significance,FRG_Loop_VUS,7YNI,SGLT1,KQC,β-4FDG (Occluded),False,268,True,20.042,False
+SLC5A2,K321R,321,Pathogenic/Likely pathogenic,FRG_LoF,8HEZ,SGLT2,LE6,Dapagliflozin,True,321,True,3.137,True
+SLC5A2,K321R,321,Pathogenic/Likely pathogenic,FRG_LoF,7VSI,SGLT2,7R3,Empagliflozin,True,321,True,3.221,True
+SLC5A2,K321R,321,Pathogenic/Likely pathogenic,FRG_LoF,8HG7,SGLT2,LFL,Sotagliflozin,True,321,True,2.992,True
+SLC5A2,K321R,321,Pathogenic/Likely pathogenic,FRG_LoF,8HDH,SGLT2,L3R,Canagliflozin,True,321,True,3.161,True
+SLC5A2,K321R,321,Pathogenic/Likely pathogenic,FRG_LoF,8HIN,SGLT2,LN9,Phlorizin,True,321,True,10.301,False
+SLC5A2,K321R,321,Pathogenic/Likely pathogenic,FRG_LoF,9KMN,SGLT2,A1EFW,α-4FDG (Inward),True,321,True,2.664,True
+SLC5A2,K321R,321,Pathogenic/Likely pathogenic,FRG_LoF,9KKQ,SGLT2,A1EFW,α-4FDG (Occluded),True,321,True,2.693,True
+SLC5A2,K321R,321,Pathogenic/Likely pathogenic,FRG_LoF,7WMV,SGLT1,1YI,LX2761,False,321,True,3.583,True
+SLC5A2,K321R,321,Pathogenic/Likely pathogenic,FRG_LoF,7YNI,SGLT1,KQC,β-4FDG (Occluded),False,321,True,2.856,True
+SLC5A2,R368W,368,Likely pathogenic,FRG_LoF,8HEZ,SGLT2,LE6,Dapagliflozin,True,368,True,15.743,False
+SLC5A2,R368W,368,Likely pathogenic,FRG_LoF,7VSI,SGLT2,7R3,Empagliflozin,True,368,True,15.932,False
+SLC5A2,R368W,368,Likely pathogenic,FRG_LoF,8HG7,SGLT2,LFL,Sotagliflozin,True,368,True,15.698,False
+SLC5A2,R368W,368,Likely pathogenic,FRG_LoF,8HDH,SGLT2,L3R,Canagliflozin,True,368,True,15.781,False
+SLC5A2,R368W,368,Likely pathogenic,FRG_LoF,8HIN,SGLT2,LN9,Phlorizin,True,368,True,18.707,False
+SLC5A2,R368W,368,Likely pathogenic,FRG_LoF,9KMN,SGLT2,A1EFW,α-4FDG (Inward),True,368,True,20.026,False
+SLC5A2,R368W,368,Likely pathogenic,FRG_LoF,9KKQ,SGLT2,A1EFW,α-4FDG (Occluded),True,368,True,19.973,False
+SLC5A2,R368W,368,Likely pathogenic,FRG_LoF,7WMV,SGLT1,1YI,LX2761,False,368,True,16.033,False
+SLC5A2,R368W,368,Likely pathogenic,FRG_LoF,7YNI,SGLT1,KQC,β-4FDG (Occluded),False,368,True,19.145,False
+SLC5A2,R479G,479,Pathogenic,FRG_LoF,8HEZ,SGLT2,LE6,Dapagliflozin,True,479,True,27.298,False
+SLC5A2,R479G,479,Pathogenic,FRG_LoF,7VSI,SGLT2,7R3,Empagliflozin,True,479,True,27.277,False
+SLC5A2,R479G,479,Pathogenic,FRG_LoF,8HG7,SGLT2,LFL,Sotagliflozin,True,479,True,27.318,False
+SLC5A2,R479G,479,Pathogenic,FRG_LoF,8HDH,SGLT2,L3R,Canagliflozin,True,479,True,27.68,False
+SLC5A2,R479G,479,Pathogenic,FRG_LoF,8HIN,SGLT2,LN9,Phlorizin,True,479,True,33.435,False
+SLC5A2,R479G,479,Pathogenic,FRG_LoF,9KMN,SGLT2,A1EFW,α-4FDG (Inward),True,479,True,27.441,False
+SLC5A2,R479G,479,Pathogenic,FRG_LoF,9KKQ,SGLT2,A1EFW,α-4FDG (Occluded),True,479,True,26.981,False
+SLC5A2,R479G,479,Pathogenic,FRG_LoF,7WMV,SGLT1,1YI,LX2761,False,479,True,27.212,False
+SLC5A2,R479G,479,Pathogenic,FRG_LoF,7YNI,SGLT1,KQC,β-4FDG (Occluded),False,479,True,26.606,False
+SLC5A1,D28N,28,Pathogenic/Likely pathogenic,GGM_LoF,8HEZ,SGLT2,LE6,Dapagliflozin,False,25,True,25.177,False
+SLC5A1,D28N,28,Pathogenic/Likely pathogenic,GGM_LoF,7VSI,SGLT2,7R3,Empagliflozin,False,25,True,26.423,False
+SLC5A1,D28N,28,Pathogenic/Likely pathogenic,GGM_LoF,8HG7,SGLT2,LFL,Sotagliflozin,False,25,True,25.594,False
+SLC5A1,D28N,28,Pathogenic/Likely pathogenic,GGM_LoF,8HDH,SGLT2,L3R,Canagliflozin,False,25,True,25.497,False
+SLC5A1,D28N,28,Pathogenic/Likely pathogenic,GGM_LoF,8HIN,SGLT2,LN9,Phlorizin,False,25,True,21.136,False
+SLC5A1,D28N,28,Pathogenic/Likely pathogenic,GGM_LoF,9KMN,SGLT2,A1EFW,α-4FDG (Inward),False,25,True,27.847,False
+SLC5A1,D28N,28,Pathogenic/Likely pathogenic,GGM_LoF,9KKQ,SGLT2,A1EFW,α-4FDG (Occluded),False,25,True,26.912,False
+SLC5A1,D28N,28,Pathogenic/Likely pathogenic,GGM_LoF,7WMV,SGLT1,1YI,LX2761,True,28,True,26.098,False
+SLC5A1,D28N,28,Pathogenic/Likely pathogenic,GGM_LoF,7YNI,SGLT1,KQC,β-4FDG (Occluded),True,28,True,27.579,False
+SLC5A1,I98T,98,Uncertain significance,GGM_SelectivityShell_VUS,8HEZ,SGLT2,LE6,Dapagliflozin,False,95,True,3.905,True
+SLC5A1,I98T,98,Uncertain significance,GGM_SelectivityShell_VUS,7VSI,SGLT2,7R3,Empagliflozin,False,95,True,3.319,True
+SLC5A1,I98T,98,Uncertain significance,GGM_SelectivityShell_VUS,8HG7,SGLT2,LFL,Sotagliflozin,False,95,True,4.568,False
+SLC5A1,I98T,98,Uncertain significance,GGM_SelectivityShell_VUS,8HDH,SGLT2,L3R,Canagliflozin,False,95,True,3.913,True
+SLC5A1,I98T,98,Uncertain significance,GGM_SelectivityShell_VUS,8HIN,SGLT2,LN9,Phlorizin,False,95,True,16.352,False
+SLC5A1,I98T,98,Uncertain significance,GGM_SelectivityShell_VUS,9KMN,SGLT2,A1EFW,α-4FDG (Inward),False,95,True,7.572,False
+SLC5A1,I98T,98,Uncertain significance,GGM_SelectivityShell_VUS,9KKQ,SGLT2,A1EFW,α-4FDG (Occluded),False,95,True,7.605,False
+SLC5A1,I98T,98,Uncertain significance,GGM_SelectivityShell_VUS,7WMV,SGLT1,1YI,LX2761,True,98,True,3.357,True
+SLC5A1,I98T,98,Uncertain significance,GGM_SelectivityShell_VUS,7YNI,SGLT1,KQC,β-4FDG (Occluded),True,98,True,7.834,False
+SLC5A1,S159P,159,Likely pathogenic,GGM_LoF,8HEZ,SGLT2,LE6,Dapagliflozin,False,156,True,8.422,False
+SLC5A1,S159P,159,Likely pathogenic,GGM_LoF,7VSI,SGLT2,7R3,Empagliflozin,False,156,True,7.971,False
+SLC5A1,S159P,159,Likely pathogenic,GGM_LoF,8HG7,SGLT2,LFL,Sotagliflozin,False,156,True,8.441,False
+SLC5A1,S159P,159,Likely pathogenic,GGM_LoF,8HDH,SGLT2,L3R,Canagliflozin,False,156,True,8.6,False
+SLC5A1,S159P,159,Likely pathogenic,GGM_LoF,8HIN,SGLT2,LN9,Phlorizin,False,156,True,11.391,False
+SLC5A1,S159P,159,Likely pathogenic,GGM_LoF,9KMN,SGLT2,A1EFW,α-4FDG (Inward),False,156,True,13.604,False
+SLC5A1,S159P,159,Likely pathogenic,GGM_LoF,9KKQ,SGLT2,A1EFW,α-4FDG (Occluded),False,156,True,12.831,False
+SLC5A1,S159P,159,Likely pathogenic,GGM_LoF,7WMV,SGLT1,1YI,LX2761,True,159,True,8.152,False
+SLC5A1,S159P,159,Likely pathogenic,GGM_LoF,7YNI,SGLT1,KQC,β-4FDG (Occluded),True,159,True,11.353,False
+SLC5A1,C255W,255,Pathogenic,GGM_LoF,8HEZ,SGLT2,LE6,Dapagliflozin,False,255,True,15.766,False
+SLC5A1,C255W,255,Pathogenic,GGM_LoF,7VSI,SGLT2,7R3,Empagliflozin,False,255,True,14.125,False
+SLC5A1,C255W,255,Pathogenic,GGM_LoF,8HG7,SGLT2,LFL,Sotagliflozin,False,255,True,15.436,False
+SLC5A1,C255W,255,Pathogenic,GGM_LoF,8HDH,SGLT2,L3R,Canagliflozin,False,255,True,15.196,False
+SLC5A1,C255W,255,Pathogenic,GGM_LoF,8HIN,SGLT2,LN9,Phlorizin,False,255,True,30.596,False
+SLC5A1,C255W,255,Pathogenic,GGM_LoF,9KMN,SGLT2,A1EFW,α-4FDG (Inward),False,255,True,24.693,False
+SLC5A1,C255W,255,Pathogenic,GGM_LoF,9KKQ,SGLT2,A1EFW,α-4FDG (Occluded),False,255,True,24.362,False
+SLC5A1,C255W,255,Pathogenic,GGM_LoF,7WMV,SGLT1,1YI,LX2761,True,255,True,11.435,False
+SLC5A1,C255W,255,Pathogenic,GGM_LoF,7YNI,SGLT1,KQC,β-4FDG (Occluded),True,255,True,23.718,False
+SLC5A1,C292Y,292,Pathogenic,GGM_LoF,8HEZ,SGLT2,LE6,Dapagliflozin,False,292,True,8.157,False
+SLC5A1,C292Y,292,Pathogenic,GGM_LoF,7VSI,SGLT2,7R3,Empagliflozin,False,292,True,8.776,False
+SLC5A1,C292Y,292,Pathogenic,GGM_LoF,8HG7,SGLT2,LFL,Sotagliflozin,False,292,True,8.262,False
+SLC5A1,C292Y,292,Pathogenic,GGM_LoF,8HDH,SGLT2,L3R,Canagliflozin,False,292,True,8.557,False
+SLC5A1,C292Y,292,Pathogenic,GGM_LoF,8HIN,SGLT2,LN9,Phlorizin,False,292,True,13.296,False
+SLC5A1,C292Y,292,Pathogenic,GGM_LoF,9KMN,SGLT2,A1EFW,α-4FDG (Inward),False,292,True,7.483,False
+SLC5A1,C292Y,292,Pathogenic,GGM_LoF,9KKQ,SGLT2,A1EFW,α-4FDG (Occluded),False,292,True,7.741,False
+SLC5A1,C292Y,292,Pathogenic,GGM_LoF,7WMV,SGLT1,1YI,LX2761,True,292,True,8.08,False
+SLC5A1,C292Y,292,Pathogenic,GGM_LoF,7YNI,SGLT1,KQC,β-4FDG (Occluded),True,292,True,7.748,False
+SLC5A1,R300H,300,Likely pathogenic,GGM_LoF,8HEZ,SGLT2,LE6,Dapagliflozin,False,300,True,12.988,False
+SLC5A1,R300H,300,Likely pathogenic,GGM_LoF,7VSI,SGLT2,7R3,Empagliflozin,False,300,True,13.416,False
+SLC5A1,R300H,300,Likely pathogenic,GGM_LoF,8HG7,SGLT2,LFL,Sotagliflozin,False,300,True,13.253,False
+SLC5A1,R300H,300,Likely pathogenic,GGM_LoF,8HDH,SGLT2,L3R,Canagliflozin,False,300,True,13.32,False
+SLC5A1,R300H,300,Likely pathogenic,GGM_LoF,8HIN,SGLT2,LN9,Phlorizin,False,300,True,2.843,True
+SLC5A1,R300H,300,Likely pathogenic,GGM_LoF,9KMN,SGLT2,A1EFW,α-4FDG (Inward),False,300,True,13.56,False
+SLC5A1,R300H,300,Likely pathogenic,GGM_LoF,9KKQ,SGLT2,A1EFW,α-4FDG (Occluded),False,300,True,13.288,False
+SLC5A1,R300H,300,Likely pathogenic,GGM_LoF,7WMV,SGLT1,1YI,LX2761,True,300,True,13.381,False
+SLC5A1,R300H,300,Likely pathogenic,GGM_LoF,7YNI,SGLT1,KQC,β-4FDG (Occluded),True,300,True,14.535,False
+SLC5A1,C355S,355,Likely pathogenic,GGM_LoF,8HEZ,SGLT2,LE6,Dapagliflozin,False,355,True,16.008,False
+SLC5A1,C355S,355,Likely pathogenic,GGM_LoF,7VSI,SGLT2,7R3,Empagliflozin,False,355,True,16.296,False
+SLC5A1,C355S,355,Likely pathogenic,GGM_LoF,8HG7,SGLT2,LFL,Sotagliflozin,False,355,True,16.243,False
+SLC5A1,C355S,355,Likely pathogenic,GGM_LoF,8HDH,SGLT2,L3R,Canagliflozin,False,355,True,16.119,False
+SLC5A1,C355S,355,Likely pathogenic,GGM_LoF,8HIN,SGLT2,LN9,Phlorizin,False,355,True,22.4,False
+SLC5A1,C355S,355,Likely pathogenic,GGM_LoF,9KMN,SGLT2,A1EFW,α-4FDG (Inward),False,355,True,22.065,False
+SLC5A1,C355S,355,Likely pathogenic,GGM_LoF,9KKQ,SGLT2,A1EFW,α-4FDG (Occluded),False,355,True,21.909,False
+SLC5A1,C355S,355,Likely pathogenic,GGM_LoF,7WMV,SGLT1,1YI,LX2761,True,355,True,16.356,False
+SLC5A1,C355S,355,Likely pathogenic,GGM_LoF,7YNI,SGLT1,KQC,β-4FDG (Occluded),True,355,True,21.553,False
+SLC5A1,Q457R,457,Pathogenic/Likely pathogenic,GGM_LoF,8HEZ,SGLT2,LE6,Dapagliflozin,False,457,True,2.644,True
+SLC5A1,Q457R,457,Pathogenic/Likely pathogenic,GGM_LoF,7VSI,SGLT2,7R3,Empagliflozin,False,457,True,3.255,True
+SLC5A1,Q457R,457,Pathogenic/Likely pathogenic,GGM_LoF,8HG7,SGLT2,LFL,Sotagliflozin,False,457,True,3.587,True
+SLC5A1,Q457R,457,Pathogenic/Likely pathogenic,GGM_LoF,8HDH,SGLT2,L3R,Canagliflozin,False,457,True,3.076,True
+SLC5A1,Q457R,457,Pathogenic/Likely pathogenic,GGM_LoF,8HIN,SGLT2,LN9,Phlorizin,False,457,True,12.149,False
+SLC5A1,Q457R,457,Pathogenic/Likely pathogenic,GGM_LoF,9KMN,SGLT2,A1EFW,α-4FDG (Inward),False,457,True,2.866,True
+SLC5A1,Q457R,457,Pathogenic/Likely pathogenic,GGM_LoF,9KKQ,SGLT2,A1EFW,α-4FDG (Occluded),False,457,True,2.882,True
+SLC5A1,Q457R,457,Pathogenic/Likely pathogenic,GGM_LoF,7WMV,SGLT1,1YI,LX2761,True,457,True,3.217,True
+SLC5A1,Q457R,457,Pathogenic/Likely pathogenic,GGM_LoF,7YNI,SGLT1,KQC,β-4FDG (Occluded),True,457,True,3.189,True
+SLC5A1,R499H,499,Likely pathogenic,GGM_LoF,8HEZ,SGLT2,LE6,Dapagliflozin,False,499,True,12.347,False
+SLC5A1,R499H,499,Likely pathogenic,GGM_LoF,7VSI,SGLT2,7R3,Empagliflozin,False,499,True,12.238,False
+SLC5A1,R499H,499,Likely pathogenic,GGM_LoF,8HG7,SGLT2,LFL,Sotagliflozin,False,499,True,12.74,False
+SLC5A1,R499H,499,Likely pathogenic,GGM_LoF,8HDH,SGLT2,L3R,Canagliflozin,False,499,True,10.915,False
+SLC5A1,R499H,499,Likely pathogenic,GGM_LoF,8HIN,SGLT2,LN9,Phlorizin,False,499,True,25.602,False
+SLC5A1,R499H,499,Likely pathogenic,GGM_LoF,9KMN,SGLT2,A1EFW,α-4FDG (Inward),False,499,True,14.881,False
+SLC5A1,R499H,499,Likely pathogenic,GGM_LoF,9KKQ,SGLT2,A1EFW,α-4FDG (Occluded),False,499,True,14.015,False
+SLC5A1,R499H,499,Likely pathogenic,GGM_LoF,7WMV,SGLT1,1YI,LX2761,True,499,True,9.605,False
+SLC5A1,R499H,499,Likely pathogenic,GGM_LoF,7YNI,SGLT1,KQC,β-4FDG (Occluded),True,499,True,15.527,False
+SLC5A1,R499P,499,Pathogenic,GGM_LoF,8HEZ,SGLT2,LE6,Dapagliflozin,False,499,True,12.347,False
+SLC5A1,R499P,499,Pathogenic,GGM_LoF,7VSI,SGLT2,7R3,Empagliflozin,False,499,True,12.238,False
+SLC5A1,R499P,499,Pathogenic,GGM_LoF,8HG7,SGLT2,LFL,Sotagliflozin,False,499,True,12.74,False
+SLC5A1,R499P,499,Pathogenic,GGM_LoF,8HDH,SGLT2,L3R,Canagliflozin,False,499,True,10.915,False
+SLC5A1,R499P,499,Pathogenic,GGM_LoF,8HIN,SGLT2,LN9,Phlorizin,False,499,True,25.602,False
+SLC5A1,R499P,499,Pathogenic,GGM_LoF,9KMN,SGLT2,A1EFW,α-4FDG (Inward),False,499,True,14.881,False
+SLC5A1,R499P,499,Pathogenic,GGM_LoF,9KKQ,SGLT2,A1EFW,α-4FDG (Occluded),False,499,True,14.015,False
+SLC5A1,R499P,499,Pathogenic,GGM_LoF,7WMV,SGLT1,1YI,LX2761,True,499,True,9.605,False
+SLC5A1,R499P,499,Pathogenic,GGM_LoF,7YNI,SGLT1,KQC,β-4FDG (Occluded),True,499,True,15.527,False

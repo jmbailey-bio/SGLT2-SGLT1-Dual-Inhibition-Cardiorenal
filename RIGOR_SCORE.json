@@ -1,0 +1,61 @@
+{
+  "schema_version": "1.0",
+  "graded_at_utc": "2026-12-07T22:01:10Z",
+  "workspace": "2026-12-07-metabolic-sglt2-sglt1-cardiorenal",
+  "manuscript": "SGLT2_SGLT1_Dual_Inhibition_Cardiorenal_Preprint.md",
+  "score": 100,
+  "max_score": 100,
+  "grade": "A+",
+  "meets_ship_threshold": true,
+  "pillars": {
+    "1_statistics_uncertainty": {
+      "score": 20,
+      "max": 20
+    },
+    "2_controls_sensitivity": {
+      "score": 20,
+      "max": 20,
+      "signals": {
+        "sensitivity": true,
+        "ablation": true,
+        "negative_control": true,
+        "dedup_or_strat": true,
+        "bias_audit": true
+      }
+    },
+    "3_multimodal_orthogonality": {
+      "score": 20,
+      "max": 20,
+      "modalities": [
+        "FAERS_Pharmacovigilance",
+        "RCSB_3D_Structure_SASA",
+        "Transcriptomics_GEO_Perturbation",
+        "ClinicalTrials_or_FDA_Label",
+        "Cheminformatics_RDKit_ChEMBL",
+        "OpenTargets_Genetics"
+      ]
+    },
+    "4_reproducibility_hygiene": {
+      "score": 15,
+      "max": 15,
+      "py_files": 6,
+      "csv_files": 16,
+      "pdf_files": 1
+    },
+    "5_limitations_epistemology": {
+      "score": 15,
+      "max": 15,
+      "has_limitations_section": true,
+      "buzzword_free_title": true
+    },
+    "6_primary_grounding": {
+      "score": 10,
+      "max": 10,
+      "pmids": 30,
+      "dois": 31,
+      "ncts": 4,
+      "pdbs": 0
+    }
+  },
+  "actionable_upgrades": []
+}

@@ -1,0 +1,314 @@
+pdb_id,transporter,lig_code,lig_name,chain,residue_num,resname,aa1,ortholog_residue,is_divergent_sglt2_vs_sglt1,region,direct_contact_4p5A,min_heavy_atom_dist_A,loo_delta_sasa_A2
+8HEZ,SGLT2,LE6,Dapagliflozin,A,75,ASN,N,SGLT1:N78,False,R1_SugarCage_Conserved,True,2.797,2.25
+8HEZ,SGLT2,LE6,Dapagliflozin,A,76,ILE,I,SGLT1:I79,False,R4_Remaining_Core,False,5.41,0.0
+8HEZ,SGLT2,LE6,Dapagliflozin,A,78,SER,S,SGLT1:S81,False,R4_Remaining_Core,False,6.359,0.0
+8HEZ,SGLT2,LE6,Dapagliflozin,A,79,GLY,G,SGLT1:G82,False,R3_Aglycone_OuterGate,True,3.287,0.249
+8HEZ,SGLT2,LE6,Dapagliflozin,A,80,HIS,H,SGLT1:H83,False,R1_SugarCage_Conserved,True,2.874,17.731
+8HEZ,SGLT2,LE6,Dapagliflozin,A,82,VAL,V,SGLT1:V85,False,R4_Remaining_Core,False,6.125,0.0
+8HEZ,SGLT2,LE6,Dapagliflozin,A,83,GLY,G,SGLT1:G86,False,R3_Aglycone_OuterGate,True,3.594,0.0
+8HEZ,SGLT2,LE6,Dapagliflozin,A,84,LEU,L,SGLT1:L87,False,R3_Aglycone_OuterGate,True,3.672,9.299
+8HEZ,SGLT2,LE6,Dapagliflozin,A,85,ALA,A,SGLT1:A88,False,R4_Remaining_Core,False,6.336,0.0
+8HEZ,SGLT2,LE6,Dapagliflozin,A,87,THR,T,SGLT1:T90,False,R3_Aglycone_OuterGate,True,3.445,11.9
+8HEZ,SGLT2,LE6,Dapagliflozin,A,95,VAL,V,SGLT1:I98,True,R2_Divergent_SelectivityShell,True,3.905,3.864
+8HEZ,SGLT2,LE6,Dapagliflozin,A,97,GLY,G,SGLT1:G100,False,R4_Remaining_Core,False,6.381,0.0
+8HEZ,SGLT2,LE6,Dapagliflozin,A,98,PHE,F,SGLT1:F101,False,R3_Aglycone_OuterGate,True,3.31,24.202
+8HEZ,SGLT2,LE6,Dapagliflozin,A,99,GLU,E,SGLT1:E102,False,R1_SugarCage_Conserved,True,3.052,2.32
+8HEZ,SGLT2,LE6,Dapagliflozin,A,100,TRP,W,SGLT1:W103,False,R4_Remaining_Core,False,5.908,0.0
+8HEZ,SGLT2,LE6,Dapagliflozin,A,101,ASN,N,SGLT1:N104,False,R4_Remaining_Core,False,5.072,0.0
+8HEZ,SGLT2,LE6,Dapagliflozin,A,102,ALA,A,SGLT1:A105,False,R3_Aglycone_OuterGate,True,3.507,1.5
+8HEZ,SGLT2,LE6,Dapagliflozin,A,103,LEU,L,SGLT1:L106,False,R4_Remaining_Core,False,6.421,0.0
+8HEZ,SGLT2,LE6,Dapagliflozin,A,105,VAL,V,SGLT1:L108,True,R4_Remaining_Core,False,6.236,0.0
+8HEZ,SGLT2,LE6,Dapagliflozin,A,153,THR,T,SGLT1:T156,False,R3_Aglycone_OuterGate,False,5.35,1.57
+8HEZ,SGLT2,LE6,Dapagliflozin,A,157,VAL,V,SGLT1:A160,True,R2_Divergent_SelectivityShell,True,3.497,14.439
+8HEZ,SGLT2,LE6,Dapagliflozin,A,161,SER,S,SGLT1:S164,False,R4_Remaining_Core,False,5.916,0.0
+8HEZ,SGLT2,LE6,Dapagliflozin,A,274,LEU,L,SGLT1:L274,False,R3_Aglycone_OuterGate,True,4.183,10.023
+8HEZ,SGLT2,LE6,Dapagliflozin,A,283,LEU,L,SGLT1:M283,True,R2_Divergent_SelectivityShell,True,4.018,3.744
+8HEZ,SGLT2,LE6,Dapagliflozin,A,286,VAL,V,SGLT1:L286,True,R2_Divergent_SelectivityShell,True,3.428,8.028
+8HEZ,SGLT2,LE6,Dapagliflozin,A,287,SER,S,SGLT1:T287,True,R2_Divergent_SelectivityShell,True,2.684,1.393
+8HEZ,SGLT2,LE6,Dapagliflozin,A,288,GLY,G,SGLT1:L288,True,R4_Remaining_Core,False,5.67,0.0
+8HEZ,SGLT2,LE6,Dapagliflozin,A,289,TRP,W,SGLT1:W289,False,R3_Aglycone_OuterGate,False,5.409,0.643
+8HEZ,SGLT2,LE6,Dapagliflozin,A,290,TYR,Y,SGLT1:Y290,False,R1_SugarCage_Conserved,True,3.824,29.19
+8HEZ,SGLT2,LE6,Dapagliflozin,A,291,TRP,W,SGLT1:W291,False,R1_SugarCage_Conserved,True,3.241,4.286
+8HEZ,SGLT2,LE6,Dapagliflozin,A,321,LYS,K,SGLT1:K321,False,R1_SugarCage_Conserved,True,3.137,0.536
+8HEZ,SGLT2,LE6,Dapagliflozin,A,450,GLY,G,SGLT1:G450,False,R4_Remaining_Core,False,5.707,0.0
+8HEZ,SGLT2,LE6,Dapagliflozin,A,453,PHE,F,SGLT1:F453,False,R3_Aglycone_OuterGate,True,3.516,18.331
+8HEZ,SGLT2,LE6,Dapagliflozin,A,454,ASP,D,SGLT1:D454,False,R3_Aglycone_OuterGate,True,3.429,14.975
+8HEZ,SGLT2,LE6,Dapagliflozin,A,456,ILE,I,SGLT1:I456,False,R3_Aglycone_OuterGate,False,4.82,5.333
+8HEZ,SGLT2,LE6,Dapagliflozin,A,457,GLN,Q,SGLT1:Q457,False,R1_SugarCage_Conserved,True,2.644,23.829
+8HEZ,SGLT2,LE6,Dapagliflozin,A,460,SER,S,SGLT1:T460,True,R2_Divergent_SelectivityShell,True,4.208,6.75
+8HEZ,SGLT2,LE6,Dapagliflozin,A,461,SER,S,SGLT1:S461,False,R4_Remaining_Core,False,6.434,0.0
+8HEZ,SGLT2,LE6,Dapagliflozin,A,525,HIS,H,SGLT1:H525,False,R3_Aglycone_OuterGate,False,6.14,0.0
+8HEZ,SGLT2,LE6,Dapagliflozin,A,526,TYR,Y,SGLT1:Y526,False,R3_Aglycone_OuterGate,True,3.656,5.193
+7VSI,SGLT2,7R3,Empagliflozin,A,75,ASN,N,SGLT1:N78,False,R1_SugarCage_Conserved,True,3.274,1.179
+7VSI,SGLT2,7R3,Empagliflozin,A,76,ILE,I,SGLT1:I79,False,R4_Remaining_Core,False,6.224,0.0
+7VSI,SGLT2,7R3,Empagliflozin,A,79,GLY,G,SGLT1:G82,False,R3_Aglycone_OuterGate,True,4.021,0.125
+7VSI,SGLT2,7R3,Empagliflozin,A,80,HIS,H,SGLT1:H83,False,R1_SugarCage_Conserved,True,3.181,13.113
+7VSI,SGLT2,7R3,Empagliflozin,A,82,VAL,V,SGLT1:V85,False,R4_Remaining_Core,False,5.906,0.0
+7VSI,SGLT2,7R3,Empagliflozin,A,83,GLY,G,SGLT1:G86,False,R3_Aglycone_OuterGate,True,3.564,1.087
+7VSI,SGLT2,7R3,Empagliflozin,A,84,LEU,L,SGLT1:L87,False,R3_Aglycone_OuterGate,True,3.413,4.347
+7VSI,SGLT2,7R3,Empagliflozin,A,87,THR,T,SGLT1:T90,False,R3_Aglycone_OuterGate,True,3.408,16.952
+7VSI,SGLT2,7R3,Empagliflozin,A,95,VAL,V,SGLT1:I98,True,R2_Divergent_SelectivityShell,True,3.319,6.266
+7VSI,SGLT2,7R3,Empagliflozin,A,97,GLY,G,SGLT1:G100,False,R4_Remaining_Core,False,5.565,0.0
+7VSI,SGLT2,7R3,Empagliflozin,A,98,PHE,F,SGLT1:F101,False,R3_Aglycone_OuterGate,True,2.403,26.738
+7VSI,SGLT2,7R3,Empagliflozin,A,99,GLU,E,SGLT1:E102,False,R1_SugarCage_Conserved,True,3.242,2.561
+7VSI,SGLT2,7R3,Empagliflozin,A,100,TRP,W,SGLT1:W103,False,R4_Remaining_Core,False,5.428,0.0
+7VSI,SGLT2,7R3,Empagliflozin,A,101,ASN,N,SGLT1:N104,False,R4_Remaining_Core,False,5.239,0.429
+7VSI,SGLT2,7R3,Empagliflozin,A,102,ALA,A,SGLT1:A105,False,R3_Aglycone_OuterGate,True,3.736,0.643
+7VSI,SGLT2,7R3,Empagliflozin,A,103,LEU,L,SGLT1:L106,False,R4_Remaining_Core,False,6.415,0.0
+7VSI,SGLT2,7R3,Empagliflozin,A,105,VAL,V,SGLT1:L108,True,R4_Remaining_Core,False,5.781,0.0
+7VSI,SGLT2,7R3,Empagliflozin,A,153,THR,T,SGLT1:T156,False,R3_Aglycone_OuterGate,True,4.471,6.038
+7VSI,SGLT2,7R3,Empagliflozin,A,154,LYS,K,SGLT1:K157,False,R4_Remaining_Core,False,6.206,0.0
+7VSI,SGLT2,7R3,Empagliflozin,A,157,VAL,V,SGLT1:A160,True,R2_Divergent_SelectivityShell,True,3.728,15.916
+7VSI,SGLT2,7R3,Empagliflozin,A,161,SER,S,SGLT1:S164,False,R4_Remaining_Core,False,6.101,0.0
+7VSI,SGLT2,7R3,Empagliflozin,A,273,ASP,D,SGLT1:D273,False,R3_Aglycone_OuterGate,False,6.316,0.0
+7VSI,SGLT2,7R3,Empagliflozin,A,274,LEU,L,SGLT1:L274,False,R3_Aglycone_OuterGate,True,3.838,19.684
+7VSI,SGLT2,7R3,Empagliflozin,A,283,LEU,L,SGLT1:M283,True,R2_Divergent_SelectivityShell,True,4.153,9.911
+7VSI,SGLT2,7R3,Empagliflozin,A,286,VAL,V,SGLT1:L286,True,R2_Divergent_SelectivityShell,True,3.452,9.397
+7VSI,SGLT2,7R3,Empagliflozin,A,287,SER,S,SGLT1:T287,True,R2_Divergent_SelectivityShell,True,2.574,3.857
+7VSI,SGLT2,7R3,Empagliflozin,A,288,GLY,G,SGLT1:L288,True,R4_Remaining_Core,False,5.841,0.0
+7VSI,SGLT2,7R3,Empagliflozin,A,289,TRP,W,SGLT1:W289,False,R3_Aglycone_OuterGate,False,5.376,0.857
+7VSI,SGLT2,7R3,Empagliflozin,A,290,TYR,Y,SGLT1:Y290,False,R1_SugarCage_Conserved,True,3.763,31.845
+7VSI,SGLT2,7R3,Empagliflozin,A,291,TRP,W,SGLT1:W291,False,R1_SugarCage_Conserved,True,3.896,0.483
+7VSI,SGLT2,7R3,Empagliflozin,A,321,LYS,K,SGLT1:K321,False,R1_SugarCage_Conserved,True,3.221,0.0
+7VSI,SGLT2,7R3,Empagliflozin,A,450,GLY,G,SGLT1:G450,False,R4_Remaining_Core,False,5.048,0.804
+7VSI,SGLT2,7R3,Empagliflozin,A,452,LEU,L,SGLT1:L452,False,R4_Remaining_Core,False,6.275,0.0
+7VSI,SGLT2,7R3,Empagliflozin,A,453,PHE,F,SGLT1:F453,False,R3_Aglycone_OuterGate,True,3.753,27.27
+7VSI,SGLT2,7R3,Empagliflozin,A,454,ASP,D,SGLT1:D454,False,R3_Aglycone_OuterGate,True,2.988,17.629
+7VSI,SGLT2,7R3,Empagliflozin,A,455,TYR,Y,SGLT1:Y455,False,R4_Remaining_Core,False,6.142,0.0
+7VSI,SGLT2,7R3,Empagliflozin,A,456,ILE,I,SGLT1:I456,False,R3_Aglycone_OuterGate,False,4.96,0.121
+7VSI,SGLT2,7R3,Empagliflozin,A,457,GLN,Q,SGLT1:Q457,False,R1_SugarCage_Conserved,True,3.255,27.544
+7VSI,SGLT2,7R3,Empagliflozin,A,460,SER,S,SGLT1:T460,True,R2_Divergent_SelectivityShell,True,4.386,7.072
+7VSI,SGLT2,7R3,Empagliflozin,A,525,HIS,H,SGLT1:H525,False,R3_Aglycone_OuterGate,False,6.059,0.121
+7VSI,SGLT2,7R3,Empagliflozin,A,526,TYR,Y,SGLT1:Y526,False,R3_Aglycone_OuterGate,True,3.975,6.883
+8HG7,SGLT2,LFL,Sotagliflozin,A,75,ASN,N,SGLT1:N78,False,R1_SugarCage_Conserved,True,2.96,2.357
+8HG7,SGLT2,LFL,Sotagliflozin,A,76,ILE,I,SGLT1:I79,False,R4_Remaining_Core,False,5.345,0.0
+8HG7,SGLT2,LFL,Sotagliflozin,A,78,SER,S,SGLT1:S81,False,R4_Remaining_Core,False,6.451,0.0
+8HG7,SGLT2,LFL,Sotagliflozin,A,79,GLY,G,SGLT1:G82,False,R3_Aglycone_OuterGate,True,3.671,0.998
+8HG7,SGLT2,LFL,Sotagliflozin,A,80,HIS,H,SGLT1:H83,False,R1_SugarCage_Conserved,True,3.177,17.525
+8HG7,SGLT2,LFL,Sotagliflozin,A,82,VAL,V,SGLT1:V85,False,R4_Remaining_Core,False,6.012,0.0
+8HG7,SGLT2,LFL,Sotagliflozin,A,83,GLY,G,SGLT1:G86,False,R3_Aglycone_OuterGate,True,3.606,0.242
+8HG7,SGLT2,LFL,Sotagliflozin,A,84,LEU,L,SGLT1:L87,False,R3_Aglycone_OuterGate,True,3.589,10.989
+8HG7,SGLT2,LFL,Sotagliflozin,A,85,ALA,A,SGLT1:A88,False,R4_Remaining_Core,False,6.328,0.0
+8HG7,SGLT2,LFL,Sotagliflozin,A,87,THR,T,SGLT1:T90,False,R3_Aglycone_OuterGate,True,3.585,14.993
+8HG7,SGLT2,LFL,Sotagliflozin,A,95,VAL,V,SGLT1:I98,True,R2_Divergent_SelectivityShell,False,4.568,6.171
+8HG7,SGLT2,LFL,Sotagliflozin,A,97,GLY,G,SGLT1:G100,False,R4_Remaining_Core,False,6.398,0.0
+8HG7,SGLT2,LFL,Sotagliflozin,A,98,PHE,F,SGLT1:F101,False,R3_Aglycone_OuterGate,True,3.195,33.41
+8HG7,SGLT2,LFL,Sotagliflozin,A,99,GLU,E,SGLT1:E102,False,R1_SugarCage_Conserved,True,3.396,2.99
+8HG7,SGLT2,LFL,Sotagliflozin,A,100,TRP,W,SGLT1:W103,False,R4_Remaining_Core,False,5.756,0.0
+8HG7,SGLT2,LFL,Sotagliflozin,A,101,ASN,N,SGLT1:N104,False,R4_Remaining_Core,False,5.73,0.0
+8HG7,SGLT2,LFL,Sotagliflozin,A,102,ALA,A,SGLT1:A105,False,R3_Aglycone_OuterGate,True,3.766,1.929
+8HG7,SGLT2,LFL,Sotagliflozin,A,153,THR,T,SGLT1:T156,False,R3_Aglycone_OuterGate,False,5.383,2.174
+8HG7,SGLT2,LFL,Sotagliflozin,A,157,VAL,V,SGLT1:A160,True,R2_Divergent_SelectivityShell,True,3.609,15.269
+8HG7,SGLT2,LFL,Sotagliflozin,A,161,SER,S,SGLT1:S164,False,R4_Remaining_Core,False,6.076,0.0
+8HG7,SGLT2,LFL,Sotagliflozin,A,274,LEU,L,SGLT1:L274,False,R3_Aglycone_OuterGate,False,5.379,5.314
+8HG7,SGLT2,LFL,Sotagliflozin,A,283,LEU,L,SGLT1:M283,True,R2_Divergent_SelectivityShell,False,4.952,6.917
+8HG7,SGLT2,LFL,Sotagliflozin,A,286,VAL,V,SGLT1:L286,True,R2_Divergent_SelectivityShell,True,3.513,10.332
+8HG7,SGLT2,LFL,Sotagliflozin,A,287,SER,S,SGLT1:T287,True,R2_Divergent_SelectivityShell,True,2.637,6.417
+8HG7,SGLT2,LFL,Sotagliflozin,A,288,GLY,G,SGLT1:L288,True,R4_Remaining_Core,False,5.704,0.0
+8HG7,SGLT2,LFL,Sotagliflozin,A,289,TRP,W,SGLT1:W289,False,R3_Aglycone_OuterGate,False,4.663,3.744
+8HG7,SGLT2,LFL,Sotagliflozin,A,290,TYR,Y,SGLT1:Y290,False,R1_SugarCage_Conserved,True,3.836,28.401
+8HG7,SGLT2,LFL,Sotagliflozin,A,291,TRP,W,SGLT1:W291,False,R1_SugarCage_Conserved,True,3.284,5.546
+8HG7,SGLT2,LFL,Sotagliflozin,A,321,LYS,K,SGLT1:K321,False,R1_SugarCage_Conserved,True,2.992,0.75
+8HG7,SGLT2,LFL,Sotagliflozin,A,450,GLY,G,SGLT1:G450,False,R4_Remaining_Core,False,6.143,0.0
+8HG7,SGLT2,LFL,Sotagliflozin,A,453,PHE,F,SGLT1:F453,False,R3_Aglycone_OuterGate,True,3.478,20.982
+8HG7,SGLT2,LFL,Sotagliflozin,A,454,ASP,D,SGLT1:D454,False,R3_Aglycone_OuterGate,True,3.216,17.269
+8HG7,SGLT2,LFL,Sotagliflozin,A,456,ILE,I,SGLT1:I456,False,R3_Aglycone_OuterGate,False,5.094,5.961
+8HG7,SGLT2,LFL,Sotagliflozin,A,457,GLN,Q,SGLT1:Q457,False,R1_SugarCage_Conserved,True,3.587,29.61
+8HG7,SGLT2,LFL,Sotagliflozin,A,460,SER,S,SGLT1:T460,True,R2_Divergent_SelectivityShell,True,4.193,10.869
+8HG7,SGLT2,LFL,Sotagliflozin,A,526,TYR,Y,SGLT1:Y526,False,R3_Aglycone_OuterGate,True,3.95,6.642
+8HDH,SGLT2,L3R,Canagliflozin,A,75,ASN,N,SGLT1:N78,False,R1_SugarCage_Conserved,True,3.127,2.25
+8HDH,SGLT2,L3R,Canagliflozin,A,76,ILE,I,SGLT1:I79,False,R4_Remaining_Core,False,5.424,0.0
+8HDH,SGLT2,L3R,Canagliflozin,A,78,SER,S,SGLT1:S81,False,R4_Remaining_Core,False,6.473,0.0
+8HDH,SGLT2,L3R,Canagliflozin,A,79,GLY,G,SGLT1:G82,False,R3_Aglycone_OuterGate,True,3.581,0.725
+8HDH,SGLT2,L3R,Canagliflozin,A,80,HIS,H,SGLT1:H83,False,R1_SugarCage_Conserved,True,3.237,16.49
+8HDH,SGLT2,L3R,Canagliflozin,A,82,VAL,V,SGLT1:V85,False,R4_Remaining_Core,False,5.89,0.0
+8HDH,SGLT2,L3R,Canagliflozin,A,83,GLY,G,SGLT1:G86,False,R3_Aglycone_OuterGate,True,3.486,0.121
+8HDH,SGLT2,L3R,Canagliflozin,A,84,LEU,L,SGLT1:L87,False,R3_Aglycone_OuterGate,True,3.586,8.574
+8HDH,SGLT2,L3R,Canagliflozin,A,85,ALA,A,SGLT1:A88,False,R4_Remaining_Core,False,6.324,0.0
+8HDH,SGLT2,L3R,Canagliflozin,A,87,THR,T,SGLT1:T90,False,R3_Aglycone_OuterGate,True,3.714,18.235
+8HDH,SGLT2,L3R,Canagliflozin,A,95,VAL,V,SGLT1:I98,True,R2_Divergent_SelectivityShell,True,3.913,5.933
+8HDH,SGLT2,L3R,Canagliflozin,A,97,GLY,G,SGLT1:G100,False,R4_Remaining_Core,False,6.352,0.0
+8HDH,SGLT2,L3R,Canagliflozin,A,98,PHE,F,SGLT1:F101,False,R3_Aglycone_OuterGate,True,3.108,28.783
+8HDH,SGLT2,L3R,Canagliflozin,A,99,GLU,E,SGLT1:E102,False,R1_SugarCage_Conserved,True,2.98,2.641
+8HDH,SGLT2,L3R,Canagliflozin,A,100,TRP,W,SGLT1:W103,False,R4_Remaining_Core,False,5.852,0.0
+8HDH,SGLT2,L3R,Canagliflozin,A,101,ASN,N,SGLT1:N104,False,R4_Remaining_Core,False,5.373,0.0
+8HDH,SGLT2,L3R,Canagliflozin,A,102,ALA,A,SGLT1:A105,False,R3_Aglycone_OuterGate,True,3.48,1.071
+8HDH,SGLT2,L3R,Canagliflozin,A,103,LEU,L,SGLT1:L106,False,R4_Remaining_Core,False,6.396,0.0
+8HDH,SGLT2,L3R,Canagliflozin,A,153,THR,T,SGLT1:T156,False,R3_Aglycone_OuterGate,False,5.508,2.053
+8HDH,SGLT2,L3R,Canagliflozin,A,157,VAL,V,SGLT1:A160,True,R2_Divergent_SelectivityShell,True,3.751,13.042
+8HDH,SGLT2,L3R,Canagliflozin,A,161,SER,S,SGLT1:S164,False,R4_Remaining_Core,False,6.151,0.0
+8HDH,SGLT2,L3R,Canagliflozin,A,273,ASP,D,SGLT1:D273,False,R3_Aglycone_OuterGate,False,5.397,0.414
+8HDH,SGLT2,L3R,Canagliflozin,A,274,LEU,L,SGLT1:L274,False,R3_Aglycone_OuterGate,True,3.811,10.506
+8HDH,SGLT2,L3R,Canagliflozin,A,283,LEU,L,SGLT1:M283,True,R2_Divergent_SelectivityShell,True,4.197,4.951
+8HDH,SGLT2,L3R,Canagliflozin,A,286,VAL,V,SGLT1:L286,True,R2_Divergent_SelectivityShell,True,3.417,8.162
+8HDH,SGLT2,L3R,Canagliflozin,A,287,SER,S,SGLT1:T287,True,R2_Divergent_SelectivityShell,True,2.617,2.786
+8HDH,SGLT2,L3R,Canagliflozin,A,288,GLY,G,SGLT1:L288,True,R4_Remaining_Core,False,5.843,0.0
+8HDH,SGLT2,L3R,Canagliflozin,A,289,TRP,W,SGLT1:W289,False,R3_Aglycone_OuterGate,False,4.886,2.143
+8HDH,SGLT2,L3R,Canagliflozin,A,290,TYR,Y,SGLT1:Y290,False,R1_SugarCage_Conserved,True,3.878,29.239
+8HDH,SGLT2,L3R,Canagliflozin,A,291,TRP,W,SGLT1:W291,False,R1_SugarCage_Conserved,True,3.304,3.536
+8HDH,SGLT2,L3R,Canagliflozin,A,321,LYS,K,SGLT1:K321,False,R1_SugarCage_Conserved,True,3.161,0.321
+8HDH,SGLT2,L3R,Canagliflozin,A,450,GLY,G,SGLT1:G450,False,R4_Remaining_Core,False,5.378,1.57
+8HDH,SGLT2,L3R,Canagliflozin,A,452,LEU,L,SGLT1:L452,False,R4_Remaining_Core,False,6.487,0.0
+8HDH,SGLT2,L3R,Canagliflozin,A,453,PHE,F,SGLT1:F453,False,R3_Aglycone_OuterGate,True,3.53,17.655
+8HDH,SGLT2,L3R,Canagliflozin,A,454,ASP,D,SGLT1:D454,False,R3_Aglycone_OuterGate,True,2.535,17.838
+8HDH,SGLT2,L3R,Canagliflozin,A,455,TYR,Y,SGLT1:Y455,False,R4_Remaining_Core,False,6.476,0.0
+8HDH,SGLT2,L3R,Canagliflozin,A,456,ILE,I,SGLT1:I456,False,R3_Aglycone_OuterGate,False,4.756,8.212
+8HDH,SGLT2,L3R,Canagliflozin,A,457,GLN,Q,SGLT1:Q457,False,R1_SugarCage_Conserved,True,3.076,21.063
+8HDH,SGLT2,L3R,Canagliflozin,A,460,SER,S,SGLT1:T460,True,R2_Divergent_SelectivityShell,True,3.973,7.286
+8HDH,SGLT2,L3R,Canagliflozin,A,461,SER,S,SGLT1:S461,False,R4_Remaining_Core,False,6.455,0.0
+8HDH,SGLT2,L3R,Canagliflozin,A,525,HIS,H,SGLT1:H525,False,R3_Aglycone_OuterGate,False,5.001,0.725
+8HDH,SGLT2,L3R,Canagliflozin,A,526,TYR,Y,SGLT1:Y526,False,R3_Aglycone_OuterGate,True,2.973,3.123
+8HIN,SGLT2,LN9,Phlorizin,A,65,TRP,W,SGLT1:W68,False,R4_Remaining_Core,False,5.439,5.464
+8HIN,SGLT2,LN9,Phlorizin,A,66,PRO,P,SGLT1:P69,False,R4_Remaining_Core,False,5.313,6.746
+8HIN,SGLT2,LN9,Phlorizin,A,69,ALA,A,SGLT1:A72,False,R4_Remaining_Core,True,4.214,14.998
+8HIN,SGLT2,LN9,Phlorizin,A,70,SER,S,SGLT1:S73,False,R4_Remaining_Core,True,3.393,10.28
+8HIN,SGLT2,LN9,Phlorizin,A,71,LEU,L,SGLT1:L74,False,R4_Remaining_Core,False,5.226,0.0
+8HIN,SGLT2,LN9,Phlorizin,A,72,PHE,F,SGLT1:F75,False,R4_Remaining_Core,False,6.215,0.0
+8HIN,SGLT2,LN9,Phlorizin,A,73,ALA,A,SGLT1:A76,False,R4_Remaining_Core,True,2.741,4.279
+8HIN,SGLT2,LN9,Phlorizin,A,74,SER,S,SGLT1:S77,False,R4_Remaining_Core,True,3.467,17.235
+8HIN,SGLT2,LN9,Phlorizin,A,75,ASN,N,SGLT1:N78,False,R1_SugarCage_Conserved,False,4.699,0.0
+8HIN,SGLT2,LN9,Phlorizin,A,76,ILE,I,SGLT1:I79,False,R4_Remaining_Core,True,3.645,6.536
+8HIN,SGLT2,LN9,Phlorizin,A,77,GLY,G,SGLT1:G80,False,R4_Remaining_Core,True,3.634,12.305
+8HIN,SGLT2,LN9,Phlorizin,A,78,SER,S,SGLT1:S81,False,R4_Remaining_Core,False,5.854,0.0
+8HIN,SGLT2,LN9,Phlorizin,A,95,VAL,V,SGLT1:I98,True,R2_Divergent_SelectivityShell,False,16.352,0.0
+8HIN,SGLT2,LN9,Phlorizin,A,154,LYS,K,SGLT1:K157,False,R4_Remaining_Core,False,6.329,0.0
+8HIN,SGLT2,LN9,Phlorizin,A,157,VAL,V,SGLT1:A160,True,R2_Divergent_SelectivityShell,False,9.078,0.0
+8HIN,SGLT2,LN9,Phlorizin,A,158,ASP,D,SGLT1:D161,False,R4_Remaining_Core,False,5.321,0.0
+8HIN,SGLT2,LN9,Phlorizin,A,197,LEU,L,SGLT1:V200,True,R4_Remaining_Core,False,5.491,3.563
+8HIN,SGLT2,LN9,Phlorizin,A,198,MET,M,SGLT1:I201,True,R4_Remaining_Core,False,5.587,0.0
+8HIN,SGLT2,LN9,Phlorizin,A,200,THR,T,SGLT1:T203,False,R4_Remaining_Core,False,6.468,0.0
+8HIN,SGLT2,LN9,Phlorizin,A,201,ASP,D,SGLT1:D204,False,R4_Remaining_Core,True,3.175,27.433
+8HIN,SGLT2,LN9,Phlorizin,A,202,THR,T,SGLT1:T205,False,R4_Remaining_Core,True,3.87,26.668
+8HIN,SGLT2,LN9,Phlorizin,A,203,VAL,V,SGLT1:L206,True,R4_Remaining_Core,False,5.933,0.0
+8HIN,SGLT2,LN9,Phlorizin,A,204,GLN,Q,SGLT1:Q207,False,R4_Remaining_Core,False,5.091,4.247
+8HIN,SGLT2,LN9,Phlorizin,A,205,THR,T,SGLT1:T208,False,R4_Remaining_Core,True,3.164,19.417
+8HIN,SGLT2,LN9,Phlorizin,A,206,PHE,F,SGLT1:V209,True,R4_Remaining_Core,False,5.463,0.242
+8HIN,SGLT2,LN9,Phlorizin,A,208,ILE,I,SGLT1:M211,True,R4_Remaining_Core,False,5.629,2.572
+8HIN,SGLT2,LN9,Phlorizin,A,283,LEU,L,SGLT1:M283,True,R2_Divergent_SelectivityShell,False,16.794,0.0
+8HIN,SGLT2,LN9,Phlorizin,A,286,VAL,V,SGLT1:L286,True,R2_Divergent_SelectivityShell,False,15.303,0.0
+8HIN,SGLT2,LN9,Phlorizin,A,287,SER,S,SGLT1:T287,True,R2_Divergent_SelectivityShell,False,14.691,0.0
+8HIN,SGLT2,LN9,Phlorizin,A,296,VAL,V,SGLT1:V296,False,R4_Remaining_Core,True,3.4,25.619
+8HIN,SGLT2,LN9,Phlorizin,A,297,ILE,I,SGLT1:I297,False,R4_Remaining_Core,False,5.599,0.0
+8HIN,SGLT2,LN9,Phlorizin,A,299,GLN,Q,SGLT1:Q299,False,R4_Remaining_Core,False,6.359,0.0
+8HIN,SGLT2,LN9,Phlorizin,A,300,ARG,R,SGLT1:R300,False,R4_Remaining_Core,True,2.843,35.941
+8HIN,SGLT2,LN9,Phlorizin,A,389,ALA,A,SGLT1:S389,True,R4_Remaining_Core,False,5.587,4.034
+8HIN,SGLT2,LN9,Phlorizin,A,392,SER,S,SGLT1:S392,False,R4_Remaining_Core,True,4.201,9.569
+8HIN,SGLT2,LN9,Phlorizin,A,393,SER,S,SGLT1:S393,False,R4_Remaining_Core,True,3.081,14.268
+8HIN,SGLT2,LN9,Phlorizin,A,394,LEU,L,SGLT1:L394,False,R4_Remaining_Core,False,5.831,0.0
+8HIN,SGLT2,LN9,Phlorizin,A,396,SER,S,SGLT1:S396,False,R4_Remaining_Core,True,4.024,15.0
+8HIN,SGLT2,LN9,Phlorizin,A,397,ILE,I,SGLT1:I397,False,R4_Remaining_Core,False,4.808,5.357
+8HIN,SGLT2,LN9,Phlorizin,A,460,SER,S,SGLT1:T460,True,R2_Divergent_SelectivityShell,False,13.333,0.0
+9KMN,SGLT2,A1EFW,α-4FDG (Inward),A,75,ASN,N,SGLT1:N78,False,R1_SugarCage_Conserved,True,3.447,2.158
+9KMN,SGLT2,A1EFW,α-4FDG (Inward),A,76,ILE,I,SGLT1:I79,False,R4_Remaining_Core,False,5.169,0.0
+9KMN,SGLT2,A1EFW,α-4FDG (Inward),A,80,HIS,H,SGLT1:H83,False,R1_SugarCage_Conserved,True,2.574,14.572
+9KMN,SGLT2,A1EFW,α-4FDG (Inward),A,84,LEU,L,SGLT1:L87,False,R3_Aglycone_OuterGate,False,5.852,0.0
+9KMN,SGLT2,A1EFW,α-4FDG (Inward),A,95,VAL,V,SGLT1:I98,True,R2_Divergent_SelectivityShell,False,7.572,0.0
+9KMN,SGLT2,A1EFW,α-4FDG (Inward),A,98,PHE,F,SGLT1:F101,False,R3_Aglycone_OuterGate,True,3.856,8.662
+9KMN,SGLT2,A1EFW,α-4FDG (Inward),A,99,GLU,E,SGLT1:E102,False,R1_SugarCage_Conserved,True,2.381,3.429
+9KMN,SGLT2,A1EFW,α-4FDG (Inward),A,100,TRP,W,SGLT1:W103,False,R4_Remaining_Core,False,6.391,0.0
+9KMN,SGLT2,A1EFW,α-4FDG (Inward),A,101,ASN,N,SGLT1:N104,False,R4_Remaining_Core,False,5.979,0.0
+9KMN,SGLT2,A1EFW,α-4FDG (Inward),A,102,ALA,A,SGLT1:A105,False,R3_Aglycone_OuterGate,True,3.237,3.429
+9KMN,SGLT2,A1EFW,α-4FDG (Inward),A,105,VAL,V,SGLT1:L108,True,R4_Remaining_Core,False,5.121,0.0
+9KMN,SGLT2,A1EFW,α-4FDG (Inward),A,157,VAL,V,SGLT1:A160,True,R2_Divergent_SelectivityShell,False,9.178,0.0
+9KMN,SGLT2,A1EFW,α-4FDG (Inward),A,283,LEU,L,SGLT1:M283,True,R2_Divergent_SelectivityShell,False,5.01,2.415
+9KMN,SGLT2,A1EFW,α-4FDG (Inward),A,286,VAL,V,SGLT1:L286,True,R2_Divergent_SelectivityShell,True,3.687,4.516
+9KMN,SGLT2,A1EFW,α-4FDG (Inward),A,287,SER,S,SGLT1:T287,True,R2_Divergent_SelectivityShell,True,3.252,8.323
+9KMN,SGLT2,A1EFW,α-4FDG (Inward),A,288,GLY,G,SGLT1:L288,True,R4_Remaining_Core,False,5.578,0.0
+9KMN,SGLT2,A1EFW,α-4FDG (Inward),A,289,TRP,W,SGLT1:W289,False,R3_Aglycone_OuterGate,False,4.603,2.357
+9KMN,SGLT2,A1EFW,α-4FDG (Inward),A,290,TYR,Y,SGLT1:Y290,False,R1_SugarCage_Conserved,True,3.394,20.4
+9KMN,SGLT2,A1EFW,α-4FDG (Inward),A,291,TRP,W,SGLT1:W291,False,R1_SugarCage_Conserved,True,2.816,5.794
+9KMN,SGLT2,A1EFW,α-4FDG (Inward),A,321,LYS,K,SGLT1:K321,False,R1_SugarCage_Conserved,True,2.664,0.857
+9KMN,SGLT2,A1EFW,α-4FDG (Inward),A,453,PHE,F,SGLT1:F453,False,R3_Aglycone_OuterGate,True,4.083,4.347
+9KMN,SGLT2,A1EFW,α-4FDG (Inward),A,456,ILE,I,SGLT1:I456,False,R3_Aglycone_OuterGate,False,5.722,1.393
+9KMN,SGLT2,A1EFW,α-4FDG (Inward),A,457,GLN,Q,SGLT1:Q457,False,R1_SugarCage_Conserved,True,2.866,14.778
+9KMN,SGLT2,A1EFW,α-4FDG (Inward),A,460,SER,S,SGLT1:T460,True,R2_Divergent_SelectivityShell,True,4.029,6.0
+9KKQ,SGLT2,A1EFW,α-4FDG (Occluded),A,75,ASN,N,SGLT1:N78,False,R1_SugarCage_Conserved,True,3.254,1.849
+9KKQ,SGLT2,A1EFW,α-4FDG (Occluded),A,76,ILE,I,SGLT1:I79,False,R4_Remaining_Core,False,4.872,0.0
+9KKQ,SGLT2,A1EFW,α-4FDG (Occluded),A,80,HIS,H,SGLT1:H83,False,R1_SugarCage_Conserved,True,2.377,12.536
+9KKQ,SGLT2,A1EFW,α-4FDG (Occluded),A,84,LEU,L,SGLT1:L87,False,R3_Aglycone_OuterGate,False,5.875,0.0
+9KKQ,SGLT2,A1EFW,α-4FDG (Occluded),A,95,VAL,V,SGLT1:I98,True,R2_Divergent_SelectivityShell,False,7.605,0.0
+9KKQ,SGLT2,A1EFW,α-4FDG (Occluded),A,98,PHE,F,SGLT1:F101,False,R3_Aglycone_OuterGate,True,3.673,7.938
+9KKQ,SGLT2,A1EFW,α-4FDG (Occluded),A,99,GLU,E,SGLT1:E102,False,R1_SugarCage_Conserved,True,2.566,4.5
+9KKQ,SGLT2,A1EFW,α-4FDG (Occluded),A,100,TRP,W,SGLT1:W103,False,R4_Remaining_Core,False,6.448,0.0
+9KKQ,SGLT2,A1EFW,α-4FDG (Occluded),A,101,ASN,N,SGLT1:N104,False,R4_Remaining_Core,False,6.196,0.0
+9KKQ,SGLT2,A1EFW,α-4FDG (Occluded),A,102,ALA,A,SGLT1:A105,False,R3_Aglycone_OuterGate,True,3.351,3.214
+9KKQ,SGLT2,A1EFW,α-4FDG (Occluded),A,105,VAL,V,SGLT1:L108,True,R4_Remaining_Core,False,5.282,0.0
+9KKQ,SGLT2,A1EFW,α-4FDG (Occluded),A,157,VAL,V,SGLT1:A160,True,R2_Divergent_SelectivityShell,False,8.557,0.0
+9KKQ,SGLT2,A1EFW,α-4FDG (Occluded),A,283,LEU,L,SGLT1:M283,True,R2_Divergent_SelectivityShell,False,4.721,1.087
+9KKQ,SGLT2,A1EFW,α-4FDG (Occluded),A,286,VAL,V,SGLT1:L286,True,R2_Divergent_SelectivityShell,True,3.27,4.931
+9KKQ,SGLT2,A1EFW,α-4FDG (Occluded),A,287,SER,S,SGLT1:T287,True,R2_Divergent_SelectivityShell,True,3.482,6.987
+9KKQ,SGLT2,A1EFW,α-4FDG (Occluded),A,288,GLY,G,SGLT1:L288,True,R4_Remaining_Core,False,5.589,0.0
+9KKQ,SGLT2,A1EFW,α-4FDG (Occluded),A,289,TRP,W,SGLT1:W289,False,R3_Aglycone_OuterGate,False,4.795,1.5
+9KKQ,SGLT2,A1EFW,α-4FDG (Occluded),A,290,TYR,Y,SGLT1:Y290,False,R1_SugarCage_Conserved,True,3.315,24.224
+9KKQ,SGLT2,A1EFW,α-4FDG (Occluded),A,291,TRP,W,SGLT1:W291,False,R1_SugarCage_Conserved,True,2.911,4.12
+9KKQ,SGLT2,A1EFW,α-4FDG (Occluded),A,321,LYS,K,SGLT1:K321,False,R1_SugarCage_Conserved,True,2.693,0.536
+9KKQ,SGLT2,A1EFW,α-4FDG (Occluded),A,453,PHE,F,SGLT1:F453,False,R3_Aglycone_OuterGate,True,4.029,2.871
+9KKQ,SGLT2,A1EFW,α-4FDG (Occluded),A,456,ILE,I,SGLT1:I456,False,R3_Aglycone_OuterGate,False,5.488,3.214
+9KKQ,SGLT2,A1EFW,α-4FDG (Occluded),A,457,GLN,Q,SGLT1:Q457,False,R1_SugarCage_Conserved,True,2.882,11.56
+9KKQ,SGLT2,A1EFW,α-4FDG (Occluded),A,460,SER,S,SGLT1:T460,True,R2_Divergent_SelectivityShell,True,3.937,5.679
+9KKQ,SGLT2,A1EFW,α-4FDG (Occluded),A,461,SER,S,SGLT1:S461,False,R4_Remaining_Core,False,6.46,0.0
+7WMV,SGLT1,1YI,LX2761,A,78,ASN,N,SGLT2:N75,False,R1_SugarCage_Conserved,True,2.93,2.478
+7WMV,SGLT1,1YI,LX2761,A,79,ILE,I,SGLT2:I76,False,R4_Remaining_Core,False,4.988,0.0
+7WMV,SGLT1,1YI,LX2761,A,82,GLY,G,SGLT2:G79,False,R3_Aglycone_OuterGate,True,4.437,1.691
+7WMV,SGLT1,1YI,LX2761,A,83,HIS,H,SGLT2:H80,False,R1_SugarCage_Conserved,True,2.607,15.308
+7WMV,SGLT1,1YI,LX2761,A,86,GLY,G,SGLT2:G83,False,R3_Aglycone_OuterGate,True,4.323,1.208
+7WMV,SGLT1,1YI,LX2761,A,87,LEU,L,SGLT2:L84,False,R3_Aglycone_OuterGate,True,3.163,4.951
+7WMV,SGLT1,1YI,LX2761,A,90,THR,T,SGLT2:T87,False,R3_Aglycone_OuterGate,True,3.489,20.808
+7WMV,SGLT1,1YI,LX2761,A,93,ALA,A,SGLT2:A90,False,R4_Remaining_Core,False,6.051,1.208
+7WMV,SGLT1,1YI,LX2761,A,94,SER,S,SGLT2:S91,False,R4_Remaining_Core,False,5.284,0.966
+7WMV,SGLT1,1YI,LX2761,A,97,ALA,A,SGLT2:A94,False,R4_Remaining_Core,False,6.342,0.0
+7WMV,SGLT1,1YI,LX2761,A,98,ILE,I,SGLT2:V95,True,R2_Divergent_SelectivityShell,True,3.357,14.316
+7WMV,SGLT1,1YI,LX2761,A,101,PHE,F,SGLT2:F98,False,R3_Aglycone_OuterGate,True,3.336,24.135
+7WMV,SGLT1,1YI,LX2761,A,102,GLU,E,SGLT2:E99,False,R1_SugarCage_Conserved,True,3.129,3.458
+7WMV,SGLT1,1YI,LX2761,A,103,TRP,W,SGLT2:W100,False,R4_Remaining_Core,False,6.03,0.0
+7WMV,SGLT1,1YI,LX2761,A,104,ASN,N,SGLT2:N101,False,R4_Remaining_Core,False,5.593,0.0
+7WMV,SGLT1,1YI,LX2761,A,105,ALA,A,SGLT2:A102,False,R3_Aglycone_OuterGate,True,3.282,1.071
+7WMV,SGLT1,1YI,LX2761,A,106,LEU,L,SGLT2:L103,False,R4_Remaining_Core,False,6.278,0.0
+7WMV,SGLT1,1YI,LX2761,A,108,LEU,L,SGLT2:V105,True,R4_Remaining_Core,False,6.28,0.0
+7WMV,SGLT1,1YI,LX2761,A,160,ALA,A,SGLT2:V157,True,R2_Divergent_SelectivityShell,False,4.778,9.42
+7WMV,SGLT1,1YI,LX2761,A,273,ASP,D,SGLT2:D273,False,R3_Aglycone_OuterGate,True,3.994,17.192
+7WMV,SGLT1,1YI,LX2761,A,274,LEU,L,SGLT2:L274,False,R3_Aglycone_OuterGate,True,3.5,7.367
+7WMV,SGLT1,1YI,LX2761,A,283,MET,M,SGLT2:L283,True,R2_Divergent_SelectivityShell,True,3.388,2.397
+7WMV,SGLT1,1YI,LX2761,A,286,LEU,L,SGLT2:V286,True,R2_Divergent_SelectivityShell,True,3.602,13.005
+7WMV,SGLT1,1YI,LX2761,A,287,THR,T,SGLT2:S287,True,R2_Divergent_SelectivityShell,True,2.71,7.393
+7WMV,SGLT1,1YI,LX2761,A,288,LEU,L,SGLT2:G288,True,R4_Remaining_Core,False,5.915,0.0
+7WMV,SGLT1,1YI,LX2761,A,289,TRP,W,SGLT2:W289,False,R3_Aglycone_OuterGate,False,5.514,0.0
+7WMV,SGLT1,1YI,LX2761,A,290,TYR,Y,SGLT2:Y290,False,R1_SugarCage_Conserved,True,3.678,31.138
+7WMV,SGLT1,1YI,LX2761,A,291,TRP,W,SGLT2:W291,False,R1_SugarCage_Conserved,True,3.368,3.148
+7WMV,SGLT1,1YI,LX2761,A,321,LYS,K,SGLT2:K321,False,R1_SugarCage_Conserved,True,3.583,0.0
+7WMV,SGLT1,1YI,LX2761,A,453,PHE,F,SGLT2:F453,False,R3_Aglycone_OuterGate,True,3.649,25.36
+7WMV,SGLT1,1YI,LX2761,A,454,ASP,D,SGLT2:D454,False,R3_Aglycone_OuterGate,True,3.109,31.995
+7WMV,SGLT1,1YI,LX2761,A,455,TYR,Y,SGLT2:Y455,False,R4_Remaining_Core,False,5.932,0.0
+7WMV,SGLT1,1YI,LX2761,A,456,ILE,I,SGLT2:I456,False,R3_Aglycone_OuterGate,False,5.43,6.28
+7WMV,SGLT1,1YI,LX2761,A,457,GLN,Q,SGLT2:Q457,False,R1_SugarCage_Conserved,True,3.217,29.828
+7WMV,SGLT1,1YI,LX2761,A,460,THR,T,SGLT2:S460,True,R2_Divergent_SelectivityShell,True,3.959,8.695
+7WMV,SGLT1,1YI,LX2761,A,461,SER,S,SGLT2:S461,False,R4_Remaining_Core,False,6.47,0.0
+7WMV,SGLT1,1YI,LX2761,A,525,HIS,H,SGLT2:H525,False,R3_Aglycone_OuterGate,True,3.081,12.871
+7WMV,SGLT1,1YI,LX2761,A,526,TYR,Y,SGLT2:Y526,False,R3_Aglycone_OuterGate,True,4.139,8.866
+7YNI,SGLT1,KQC,β-4FDG (Occluded),A,78,ASN,N,SGLT2:N75,False,R1_SugarCage_Conserved,True,3.551,1.728
+7YNI,SGLT1,KQC,β-4FDG (Occluded),A,79,ILE,I,SGLT2:I76,False,R4_Remaining_Core,False,4.674,0.0
+7YNI,SGLT1,KQC,β-4FDG (Occluded),A,82,GLY,G,SGLT2:G79,False,R3_Aglycone_OuterGate,False,6.451,0.0
+7YNI,SGLT1,KQC,β-4FDG (Occluded),A,83,HIS,H,SGLT2:H80,False,R1_SugarCage_Conserved,True,2.206,15.499
+7YNI,SGLT1,KQC,β-4FDG (Occluded),A,87,LEU,L,SGLT2:L84,False,R3_Aglycone_OuterGate,False,5.932,0.0
+7YNI,SGLT1,KQC,β-4FDG (Occluded),A,98,ILE,I,SGLT2:V95,True,R2_Divergent_SelectivityShell,False,7.834,0.0
+7YNI,SGLT1,KQC,β-4FDG (Occluded),A,101,PHE,F,SGLT2:F98,False,R3_Aglycone_OuterGate,True,4.204,0.321
+7YNI,SGLT1,KQC,β-4FDG (Occluded),A,102,GLU,E,SGLT2:E99,False,R1_SugarCage_Conserved,True,2.765,4.005
+7YNI,SGLT1,KQC,β-4FDG (Occluded),A,103,TRP,W,SGLT2:W100,False,R4_Remaining_Core,False,6.471,0.0
+7YNI,SGLT1,KQC,β-4FDG (Occluded),A,104,ASN,N,SGLT2:N101,False,R4_Remaining_Core,False,5.605,0.0
+7YNI,SGLT1,KQC,β-4FDG (Occluded),A,105,ALA,A,SGLT2:A102,False,R3_Aglycone_OuterGate,True,3.501,0.857
+7YNI,SGLT1,KQC,β-4FDG (Occluded),A,106,LEU,L,SGLT2:L103,False,R4_Remaining_Core,False,6.497,0.0
+7YNI,SGLT1,KQC,β-4FDG (Occluded),A,156,THR,T,SGLT2:T153,False,R3_Aglycone_OuterGate,False,4.637,2.143
+7YNI,SGLT1,KQC,β-4FDG (Occluded),A,157,LYS,K,SGLT2:K154,False,R4_Remaining_Core,False,5.63,0.107
+7YNI,SGLT1,KQC,β-4FDG (Occluded),A,160,ALA,A,SGLT2:V157,True,R2_Divergent_SelectivityShell,False,8.176,0.0
+7YNI,SGLT1,KQC,β-4FDG (Occluded),A,283,MET,M,SGLT2:L283,True,R2_Divergent_SelectivityShell,True,3.649,2.696
+7YNI,SGLT1,KQC,β-4FDG (Occluded),A,286,LEU,L,SGLT2:V286,True,R2_Divergent_SelectivityShell,True,3.295,6.642
+7YNI,SGLT1,KQC,β-4FDG (Occluded),A,287,THR,T,SGLT2:S287,True,R2_Divergent_SelectivityShell,True,3.284,4.83
+7YNI,SGLT1,KQC,β-4FDG (Occluded),A,288,LEU,L,SGLT2:G288,True,R4_Remaining_Core,False,5.521,0.0
+7YNI,SGLT1,KQC,β-4FDG (Occluded),A,289,TRP,W,SGLT2:W289,False,R3_Aglycone_OuterGate,True,4.193,0.321
+7YNI,SGLT1,KQC,β-4FDG (Occluded),A,290,TYR,Y,SGLT2:Y290,False,R1_SugarCage_Conserved,True,3.073,20.254
+7YNI,SGLT1,KQC,β-4FDG (Occluded),A,291,TRP,W,SGLT2:W291,False,R1_SugarCage_Conserved,True,3.6,1.526
+7YNI,SGLT1,KQC,β-4FDG (Occluded),A,321,LYS,K,SGLT2:K321,False,R1_SugarCage_Conserved,True,2.856,0.0
+7YNI,SGLT1,KQC,β-4FDG (Occluded),A,453,PHE,F,SGLT2:F453,False,R3_Aglycone_OuterGate,True,3.254,11.453
+7YNI,SGLT1,KQC,β-4FDG (Occluded),A,456,ILE,I,SGLT2:I456,False,R3_Aglycone_OuterGate,True,4.197,4.929
+7YNI,SGLT1,KQC,β-4FDG (Occluded),A,457,GLN,Q,SGLT2:Q457,False,R1_SugarCage_Conserved,True,3.189,4.167
+7YNI,SGLT1,KQC,β-4FDG (Occluded),A,460,THR,T,SGLT2:S460,True,R2_Divergent_SelectivityShell,True,3.985,2.143
