@@ -3,8 +3,7 @@
 Passed internal AI review (2026-12-07).
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24955649.svg)](https://doi.org/10.5281/zenodo.24955649)
-[![Verified Reproducible](https://img.shields.io/badge/Verified-Reproducible-2ea44f)](PROOF_CERTIFICATE.json)
-[![CI Verify](https://github.com/jmbailey-bio/SGLT2-SGLT1-Dual-Inhibition-Cardiorenal/actions/workflows/verify.yml/badge.svg)](https://github.com/jmbailey-bio/SGLT2-SGLT1-Dual-Inhibition-Cardiorenal/actions/workflows/verify.yml)
+[![Source and artifact checks](https://github.com/jmbailey-bio/SGLT2-SGLT1-Dual-Inhibition-Cardiorenal/actions/workflows/verify.yml/badge.svg)](https://github.com/jmbailey-bio/SGLT2-SGLT1-Dual-Inhibition-Cardiorenal/actions/workflows/verify.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 **Author:** Jacob M. Bailey (Independent Researcher) | **ORCID:** [0009-0000-6433-5772](https://orcid.org/0009-0000-6433-5772)  
@@ -12,7 +11,7 @@ Passed internal AI review (2026-12-07).
 
 ## Overview
 
-This repository provides a fully reproducible four-pillar translational study comparing dual SGLT1/SGLT2 inhibition (sotagliflozin) with selective SGLT2 inhibitors (empagliflozin, dapagliflozin, canagliflozin) across target genetics, three-organ human transcriptomics, five-quarter FDA FAERS pharmacovigilance forensics, ten human cryo-EM complexes, and stereochemistry-verified RDKit analog screening.
+This repository provides a four-pillar translational study comparing dual SGLT1/SGLT2 inhibition (sotagliflozin) with selective SGLT2 inhibitors (empagliflozin, dapagliflozin, canagliflozin) across target genetics, three-organ human transcriptomics, five-quarter FDA FAERS pharmacovigilance forensics, ten human cryo-EM complexes, and stereochemistry-verified RDKit analog screening.
 
 ## Findings
 
